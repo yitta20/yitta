@@ -17,4 +17,4 @@ if __name__ == '__main__':
     given_args = parser.parse_args()
 
     print(f"Buscando cotizacion para el simbolo '{given_args.symbol}'")
-    print(f"Cotizacion de {given_args.symbol} el {datetime.today(^)}: {get_quote(given_args.symbol^)}")
+    print(f"Cotizacion de {given_args.symbol} el {datetime.today()}: {get_quote(given_args.symbol)}")
